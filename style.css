@@ -1,0 +1,107 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+
+html, body{
+    width: 100%;
+    height: 100%;
+}
+
+#main{
+    width: 100%;
+    height: 100%;
+    /* background-color: antiquewhite; */
+}
+
+#heading{
+    width: 100%;
+    height: 35%;
+    background-image: url(https://img.freepik.com/premium-photo/abstract-neon-lights-background-with-smoke-fog-grunge-texture_324689-575.jpg?semt=ais_hybrid&w=740&q=80);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#title{
+    width: 300px;
+    height: 150px;
+    text-align: center;
+    color: aqua;
+    font-weight: bolder;
+    margin-top: 5%;
+}
+
+#content{
+    width: 100%;
+    height: 35%;
+    /* background-color: aquamarine; */
+    display: flex;
+}
+
+#profile{
+    width: 50%;
+    height: 100%;
+}
+
+#image-container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+#image{
+    width: 100px;
+    height: 100px;
+    background-color: white;
+    border-radius: 50%;
+    border:  1px solid black;
+
+}
+
+#image img{
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    overflow: hidden;
+}
+
+#skills{
+    width: 50%;
+    height: 100%;
+}
+
+
+#bottom{
+    width: 100%;
+    height: 30%;
+    /* background-color: blue; */
+    text-align: center;
+    color: #40515e;
+}
+
+#bottom h2{
+    margin-top: 20px;
+}
+
+#bottom button{
+    padding: 5px;
+    border-radius: 10px;
+    background-color: rgb(55, 167, 211);
+    font-weight: bolder;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+#social-mdeia{
+    /* background-color: rgb(55, 167, 211); */
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    margin-top: 20px;
+}
+
